@@ -1,0 +1,4 @@
+bank_env
+Data/
+__pycache__
+.env
